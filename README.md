@@ -23,16 +23,16 @@ Lately that has meant a **voice tutor that waits for your consent before helping
 ## Selected work
 
 <p align="center">
-  <a href="https://explanix.vercel.app"><img src="assets/projects/explanix.svg" width="49%" alt="Explanix: a voice-first tutor built on the Feynman technique"></a>
-  <a href="https://soilstice.vercel.app"><img src="assets/projects/soilstice.svg" width="49%" alt="Soilstice: crop rotation intelligence built on NASA and USDA data"></a>
-</p>
-<p align="center">
-  <a href="https://baat-2-badlav.vercel.app"><img src="assets/projects/baat2badlav.svg" width="49%" alt="Baat2Badlav: civic AI that turns citizen voices into development signals"></a>
   <a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest"><img src="assets/projects/tunique.svg" width="49%" alt="Tunique: a private offline music player for Android"></a>
+  <a href="https://explanix.vercel.app"><img src="assets/projects/explanix.svg" width="49%" alt="Explanix: a voice-first tutor built on the Feynman technique"></a>
 </p>
 <p align="center">
-  <a href="https://reliefnetra-99802.web.app"><img src="assets/projects/reliefnetra.svg" width="49%" alt="ReliefNetra: real-time AI crisis response and volunteer coordination"></a>
+  <a href="https://soilstice.vercel.app"><img src="assets/projects/soilstice.svg" width="49%" alt="Soilstice: crop rotation intelligence built on NASA and USDA data"></a>
+  <a href="https://baat-2-badlav.vercel.app"><img src="assets/projects/baat2badlav.svg" width="49%" alt="Baat2Badlav: civic AI that turns citizen voices into development signals"></a>
+</p>
+<p align="center">
   <a href="https://github.com/sc-likes-to-code/my-env"><img src="assets/projects/support-rl-env.svg" width="49%" alt="Support RL Env: an OpenEnv environment for evaluating AI agents"></a>
+  <a href="https://github.com/sc-likes-to-code/amazon-ml-challenge"><img src="assets/projects/amazon-ml-challenge.svg" width="49%" alt="Amazon ML Challenge 2026: business entity resolution over 12.5M records, 0.834 macro F0.5 and 90.8% precision"></a>
 </p>
 
 <details>
@@ -41,6 +41,7 @@ Lately that has meant a **voice tutor that waits for your consent before helping
 
 | Project | What it is | Stack | |
 |---|---|---|---|
+| **ReliefNetra** | Turns scattered disaster reports into ranked, real-time incidents and matches volunteers to them | React · Gemini · Firebase | [Live](https://reliefnetra-99802.web.app) · [Code](https://github.com/sc-likes-to-code/ReliefNetra) |
 | **LitReimagined** | Public-domain classics side by side with AI-modernised versions, in a page-turning book view | Next.js · Gemini · Supabase | [Live](https://lit-reimagined.vercel.app) · [Code](https://github.com/sc-likes-to-code/LitReimagined) |
 | **WhatNow** | A calm first-response guide that tells you what to do next in an emergency | TypeScript | [Live](https://whatnow-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/WhatNow) |
 | **ReviewIQ** | BERT sentiment analysis trained on a laptop RTX 4060 with mixed precision, served with Streamlit | Python · PyTorch · BERT | [Live](https://sc-review-iq.streamlit.app) · [Code](https://github.com/sc-likes-to-code/ReviewIQ) |
