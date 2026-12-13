@@ -1,194 +1,103 @@
-<h1 align="center">Hi 👋, I'm Shourjya Chakraborty</h1>
-
-<div align="center">  
-  
-  ![gitartwork](gitartwork.svg)
-
-</div>
-
-<!--
-<h3 align="center">A passionate Web Developer and ML Enthusiast</h3>
+<a href="https://shourjya.me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Shourjya Chakraborty: full-stack developer and AI/ML engineer in Kolkata, India, building products where the web meets machine learning." src="assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-🌟 Exploring the realms of technology to build innovative solutions. <br>
-🌟 Driven by curiosity, learning, and creating impactful projects.  
+  <a href="https://shourjya.me"><img src="https://img.shields.io/badge/Portfolio-shourjya.me-0b0b0c?style=for-the-badge&labelColor=0b0b0c&color=e3b26a" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/shourjya-chakraborty"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b0b0c?style=for-the-badge&logo=linkedin&logoColor=ece9e2&labelColor=0b0b0c&color=26252a" alt="LinkedIn"></a>
+  <a href="mailto:sc.code05@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0b0b0c?style=for-the-badge&logo=gmail&logoColor=ece9e2&labelColor=0b0b0c&color=26252a" alt="Email"></a>
 </p>
 
+<br>
 
+I'm a full-stack developer who likes the part where a model meets a real user. Most of what I build pairs a **Next.js or Flutter front end** with a **Python / FastAPI back end** and some machine learning in between, and I care about the details on both sides: honest outputs, tests, and an interface that feels considered.
 
+Lately that has meant a **voice tutor that waits for your consent before helping**, a **crop-planning tool built on NASA data** that refuses to make numbers up, and an **Android music player** that's now on its second release.
 
-<h3 align="center">📊 GitHub Stats:</h3>
-<p align="center">
-  <img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sc-likes-to-code&layout=compact&theme=highcontrast" alt="sc-likes-to-code" />
-</p>
--->
-<!--
-<h3 align="center">📊 GitHub Stats:</h3>
-<div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sc-likes-to-code&theme=highcontrast" height="180em" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sc-likes-to-code&theme=highcontrast" height="180em" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sc-likes-to-code&theme=highcontrast" height="180em" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sc-likes-to-code&theme=highcontrast" height="180em" />
-</div>
+<br>
 
-<br/>
--->
-<!-- Second row for Top Languages -->
-<!--
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sc-likes-to-code&layout=compact&theme=highcontrast" alt="Top Languages" />
-</div>
--->
----
-<!--
-<h3 align="center">🌐 Connect with me:</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/shourjya-chakraborty/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-</p>
-
----
+## Selected work
 
 <p align="center">
-✨ Always learning | 🚀 Enthusiastic about Tech | 🌈 Let's build something amazing!  
+  <a href="https://explanix.vercel.app"><img src="assets/projects/explanix.svg" width="49%" alt="Explanix: a voice-first tutor built on the Feynman technique"></a>
+  <a href="https://soilstice.vercel.app"><img src="assets/projects/soilstice.svg" width="49%" alt="Soilstice: crop rotation intelligence built on NASA and USDA data"></a>
 </p>
--->
-<div align="center">
-
-# 💫 About Me:
-
-<p>
-Building full-stack apps + exploring machine learning 🚀 <br/> 
-Focused on scalable systems, clean UI, and real-world impact
+<p align="center">
+  <a href="https://baat-2-badlav.vercel.app"><img src="assets/projects/baat2badlav.svg" width="49%" alt="Baat2Badlav: civic AI that turns citizen voices into development signals"></a>
+  <a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest"><img src="assets/projects/tunique.svg" width="49%" alt="Tunique: a private offline music player for Android"></a>
+</p>
+<p align="center">
+  <a href="https://reliefnetra-99802.web.app"><img src="assets/projects/reliefnetra.svg" width="49%" alt="ReliefNetra: real-time AI crisis response and volunteer coordination"></a>
+  <a href="https://github.com/sc-likes-to-code/my-env"><img src="assets/projects/support-rl-env.svg" width="49%" alt="Support RL Env: an OpenEnv environment for evaluating AI agents"></a>
 </p>
 
-</div>
+<details>
+<summary><b>More things I've built</b></summary>
+<br>
 
-<div align="center">
+| Project | What it is | Stack | |
+|---|---|---|---|
+| **LitReimagined** | Public-domain classics side by side with AI-modernised versions, in a page-turning book view | Next.js · Gemini · Supabase | [Live](https://lit-reimagined.vercel.app) · [Code](https://github.com/sc-likes-to-code/LitReimagined) |
+| **WhatNow** | A calm first-response guide that tells you what to do next in an emergency | TypeScript | [Live](https://whatnow-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/WhatNow) |
+| **ReviewIQ** | BERT sentiment analysis trained on a laptop RTX 4060 with mixed precision, served with Streamlit | Python · PyTorch · BERT | [Live](https://sc-review-iq.streamlit.app) · [Code](https://github.com/sc-likes-to-code/ReviewIQ) |
+| **ZentroMart VoiceOps** | Voice support agent with hybrid RAG, multi-turn tool calling and caller verification | Python · Gemini · RAG | [Code](https://github.com/sc-likes-to-code/zentromart-voiceops) |
+| **SentinelScan** | Web security scanner for headers and TLS, with a dashboard and JSON/CSV reports (119 tests) | Python · FastAPI · Next.js | [Code](https://github.com/sc-likes-to-code/sentinel-scan) |
+| **HandCricket Arena** | Real-time multiplayer hand cricket with private rooms and animated SVG hands | TypeScript · Socket.IO | [Live](https://handcricket-arena-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/HandCricket-Arena) |
+| **BankLens** | Banking analytics with statistical risk models, segment profiles and a SQL console | HTML · JavaScript · SQL | [Code](https://github.com/sc-likes-to-code/banklens) |
+| **Paradox Atlas** | An interactive map of paradoxes, organised by the logic that makes them work | TypeScript | [Live](https://paradox-atlas-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/paradox-atlas) |
+| **Lumina** | A cinematic atlas of the world's great scientists, inventors and mathematicians | TypeScript | [Live](https://lumina-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/lumina) |
+| **CosmosHub** | AI-assisted news and knowledge feed with summaries and credibility signals | JavaScript · AI | [Live](https://cosmos-hub-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/CosmosHub) |
 
-# 🌐 Socials:
+</details>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shourjya-chakraborty)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sc.code05@gmail.com)
+<br>
 
-</div>
-
-<div align="center">
-
-# 💻 Tech Stack:
-
-### 🧠 Languages
-<img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-<img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-
-<br/>
-
-### 🎨 Frontend
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-<img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D"/>
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-
-<br/>
-
-### ⚙️ Backend & APIs
-<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
-<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi"/>
-
-<br/>
-
-### 🗄️ Databases
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-<br/>
-
-### 🤖 ML / Data
-<img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-<br/>
-
-### ☁️ DevOps & Cloud
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white"/>
-
-<br/>
-
-### 🛠️ Tools
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"/>
-
-</div>
-
----
-
-<h1 align="center">📊 GitHub Stats:</h1>
-
-<div align="center">
-
-  <!-- Top row -->
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sc-likes-to-code&theme=highcontrast" height="170em"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sc-likes-to-code&theme=highcontrast" height="170em"/>
-
-  <br/>
-
-  <!-- Second row -->
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sc-likes-to-code&theme=highcontrast" height="170em"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sc-likes-to-code&theme=highcontrast" height="170em"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <!-- Stats + streak -->
-  <img src="https://github-readme-stats.shion.dev/api?username=sc-likes-to-code&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true" height="170em"/>
-  <img src="https://streak-stats.demolab.com/?user=sc-likes-to-code&theme=vue-dark&hide_border=false" height="170em"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <!-- Top languages -->
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sc-likes-to-code&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="170em"/>
-
-</div>
-
----
+## Toolkit
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sc-likes-to-code&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjava%2Ccpp%2Ckotlin%2Cdart&theme=light">
+    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjava%2Ccpp%2Ckotlin%2Cdart&theme=dark" alt="Python, TypeScript, Java, C++, Kotlin, Dart">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cnodejs%2Cfastapi%2Cflutter&theme=light">
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cnodejs%2Cfastapi%2Cflutter&theme=dark" alt="React, Next.js, Tailwind CSS, Node.js, FastAPI, Flutter">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Csupabase%2Cpostgres%2Cmongodb&theme=light">
+    <img src="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Csupabase%2Cpostgres%2Cmongodb&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, Supabase, PostgreSQL, MongoDB">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=firebase%2Cdocker%2Cvercel%2Cgit%2Clinux%2Cfigma&theme=light">
+    <img src="https://skillicons.dev/icons?i=firebase%2Cdocker%2Cvercel%2Cgit%2Clinux%2Cfigma&theme=dark" alt="Firebase, Docker, Vercel, Git, Linux, Figma">
+  </picture>
 </p>
 
----
+<p align="center"><sub>Also comfortable with Gemini and other LLM APIs, RAG pipelines, WebSockets, Three.js, Streamlit and Hugging Face.</sub></p>
 
-<h3 align="center">Hacktoberfest 2025:</h3>
+<br>
 
-[![An image of @sclikestocode's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sclikestocode)](https://holopin.io/@sclikestocode)
+## Right now
 
----
+- 🔭 **Building:** new releases of Tunique and a voice-first tutoring engine in Explanix
+- 🌱 **Learning:** diffusion models and probabilistic ML, applied to climate data
+- 🤝 **Open to:** SDE and ML-engineering internships and roles, and interesting collaborations
 
-<h3 align="center">✍️ Random Dev Quote</h3>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sc-likes-to-code/sc-likes-to-code/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sc-likes-to-code/sc-likes-to-code/output/github-snake.svg">
+  <img alt="My GitHub contribution graph, animated" src="https://raw.githubusercontent.com/sc-likes-to-code/sc-likes-to-code/output/github-snake-dark.svg">
+</picture>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" />
+  <sub>Thanks for stopping by. The fastest way to reach me is <a href="mailto:sc.code05@gmail.com">email</a>, and there's more on <a href="https://shourjya.me">shourjya.me</a>.</sub>
 </p>

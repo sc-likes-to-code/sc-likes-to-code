@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-label="Tunique: A private, offline music player for the songs you own: gapless playback, synced lyrics, listening stats, friends and a yearly Wrapped.">
+<defs>
+  <radialGradient id="g" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#ffb020" stop-opacity=".16"/><stop offset="1" stop-color="#ffb020" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="599" height="329" rx="16" fill="#0b0b0c" stroke="#2a2930"/>
+<rect x=".5" y=".5" width="599" height="329" rx="16" fill="url(#g)"/>
+<g opacity=".95" transform="translate(508 100) scale(.85) translate(-508 -100)"><rect x="430" y="93.0" width="6" height="14" rx="3" fill="#ffb020" fill-opacity="0.48"/><rect x="442" y="87.0" width="6" height="26" rx="3" fill="#ffb020" fill-opacity="0.59"/><rect x="454" y="80.0" width="6" height="40" rx="3" fill="#ffb020" fill-opacity="0.72"/><rect x="466" y="71.0" width="6" height="58" rx="3" fill="#ffb020" fill-opacity="0.89"/><rect x="478" y="78.0" width="6" height="44" rx="3" fill="#ffb020" fill-opacity="0.76"/><rect x="490" y="65.0" width="6" height="70" rx="3" fill="#ffb020" fill-opacity="1.00"/><rect x="502" y="74.0" width="6" height="52" rx="3" fill="#ffb020" fill-opacity="0.83"/><rect x="514" y="82.0" width="6" height="36" rx="3" fill="#ffb020" fill-opacity="0.68"/><rect x="526" y="70.0" width="6" height="60" rx="3" fill="#ffb020" fill-opacity="0.91"/><rect x="538" y="85.0" width="6" height="30" rx="3" fill="#ffb020" fill-opacity="0.63"/><rect x="550" y="77.0" width="6" height="46" rx="3" fill="#ffb020" fill-opacity="0.78"/><rect x="562" y="89.0" width="6" height="22" rx="3" fill="#ffb020" fill-opacity="0.55"/><rect x="574" y="94.0" width="6" height="12" rx="3" fill="#ffb020" fill-opacity="0.46"/></g>
+<text x="36" y="52" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12.5" letter-spacing="2" fill="#ffb020">04  /  ANDROID APP  ·  RELEASED</text>
+<text x="34" y="108" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="44" fill="#ece9e2" letter-spacing="-.5">Tunique</text>
+<text x="36" y="144" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">A private, offline music player for the songs</text><text x="36" y="169" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">you own: gapless playback, synced lyrics,</text><text x="36" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">listening stats, friends and a yearly Wrapped.</text>
+<text x="36" y="227" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="1.1" fill="#5b5852">FLUTTER · DART · KOTLIN · GOOGLE SIGN-IN</text>
+<line x1="36" y1="243" x2="564" y2="243" stroke="#26252a"/>
+<text x="36" y="279" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" font-style="italic" fill="#ece9e2">v1.1.0</text>
+<text x="36" y="302" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5b5852">out now for Android 8.0+, no ads, no account</text>
+<text x="564" y="279" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#ffb020">DOWNLOAD ↗</text>
+
+</svg>
