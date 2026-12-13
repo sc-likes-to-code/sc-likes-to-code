@@ -10,7 +10,7 @@
 <text x="36" y="144" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">A private, offline music player for the songs</text><text x="36" y="169" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">you own: gapless playback, synced lyrics,</text><text x="36" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">listening stats, friends and a yearly Wrapped.</text>
 <text x="36" y="227" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="1.1" fill="#5b5852">FLUTTER · DART · KOTLIN · GOOGLE SIGN-IN</text>
 <line x1="36" y1="243" x2="564" y2="243" stroke="#26252a"/>
-<text x="36" y="279" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" font-style="italic" fill="#ece9e2">v1.1.0</text>
+<text x="36" y="279" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" font-style="italic" fill="#ece9e2">v1.1.1</text>
 <text x="36" y="302" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5b5852">out now for Android 8.0+, no ads, no account</text>
 <text x="564" y="279" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#ffb020">DOWNLOAD ↗</text>
 

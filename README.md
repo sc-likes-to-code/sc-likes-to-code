@@ -41,7 +41,6 @@ Lately that has meant a **voice tutor that waits for your consent before helping
 
 | Project | What it is | Stack | |
 |---|---|---|---|
-| **ReliefNetra** | Turns scattered disaster reports into ranked, real-time incidents and matches volunteers to them | React · Gemini · Firebase | [Live](https://reliefnetra-99802.web.app) · [Code](https://github.com/sc-likes-to-code/ReliefNetra) |
 | **LitReimagined** | Public-domain classics side by side with AI-modernised versions, in a page-turning book view | Next.js · Gemini · Supabase | [Live](https://lit-reimagined.vercel.app) · [Code](https://github.com/sc-likes-to-code/LitReimagined) |
 | **WhatNow** | A calm first-response guide that tells you what to do next in an emergency | TypeScript | [Live](https://whatnow-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/WhatNow) |
 | **ReviewIQ** | BERT sentiment analysis trained on a laptop RTX 4060 with mixed precision, served with Streamlit | Python · PyTorch · BERT | [Live](https://sc-review-iq.streamlit.app) · [Code](https://github.com/sc-likes-to-code/ReviewIQ) |
@@ -52,6 +51,7 @@ Lately that has meant a **voice tutor that waits for your consent before helping
 | **Paradox Atlas** | An interactive map of paradoxes, organised by the logic that makes them work | TypeScript | [Live](https://paradox-atlas-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/paradox-atlas) |
 | **Lumina** | A cinematic atlas of the world's great scientists, inventors and mathematicians | TypeScript | [Live](https://lumina-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/lumina) |
 | **CosmosHub** | AI-assisted news and knowledge feed with summaries and credibility signals | JavaScript · AI | [Live](https://cosmos-hub-sc.vercel.app) · [Code](https://github.com/sc-likes-to-code/CosmosHub) |
+| **ReliefNetra** | Turns scattered disaster reports into ranked, real-time incidents and matches volunteers to them | React · Gemini · Firebase | [Live](https://reliefnetra-99802.web.app) · [Code](https://github.com/sc-likes-to-code/ReliefNetra) |
 
 </details>
 
