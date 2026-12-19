@@ -16,7 +16,7 @@
 
 I'm a full-stack developer who likes the part where a model meets a real user. Most of what I build pairs a **Next.js or Flutter front end** with a **Python / FastAPI back end** and some machine learning in between, and I care about the details on both sides: honest outputs, tests, and an interface that feels considered.
 
-Lately that has meant a **voice tutor that waits for your consent before helping**, a **crop-planning tool built on NASA data** that refuses to make numbers up, and an **Android music player** that's now on v1.1.1.
+Lately that has meant a **voice tutor that waits for your consent before helping**, a **crop-planning tool built on NASA data** that refuses to make numbers up, and an **Android music player** that's now on v1.3.0.
 
 <br>
 
