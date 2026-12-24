@@ -16,14 +16,14 @@
 
 I'm a full-stack developer who likes the part where a model meets a real user. Most of what I build pairs a **Next.js or Flutter front end** with a **Python / FastAPI back end** and some machine learning in between, and I care about the details on both sides: honest outputs, tests, and an interface that feels considered.
 
-Lately that has meant a **voice tutor that waits for your consent before helping**, a **crop-planning tool built on NASA data** that refuses to make numbers up, and an **Android music player** that's now on v1.10.1, with a player that takes the colours of the cover, live lyrics, and search that finds a song by a line you remember.
+Lately that has meant a **voice tutor that waits for your consent before helping**, a **crop-planning tool built on NASA data** that refuses to make numbers up, and an **Android music player** that's now on v1.11.0, with a player that takes the colours of the cover, live lyrics, and search that finds a song by a line you remember.
 
 <br>
 
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest"><img src="assets/projects/tunique.svg" width="49%" alt="Tunique v1.10.1: a private offline music player for Android, with live lyrics, search by lyrics, smart playlists, Android Auto and Blend"></a>
+  <a href="https://shourjya.me/tunique"><img src="assets/projects/tunique.svg" width="49%" alt="Tunique v1.11.0: a private offline music player for Android, with live lyrics, search by lyrics, smart playlists, Android Auto and Blend"></a>
   <a href="https://explanix.vercel.app"><img src="assets/projects/explanix.svg" width="49%" alt="Explanix: a voice-first tutor built on the Feynman technique"></a>
 </p>
 <p align="center">
