@@ -23,7 +23,7 @@ Lately that has meant a **voice tutor that waits for your consent before helping
 ## Selected work
 
 <p align="center">
-  <a href="https://shourjya.me/tunique"><img src="assets/projects/tunique.svg" width="49%" alt="Tunique v1.11.1: a private offline music player for Android, with live lyrics, search by lyrics, smart playlists, Android Auto and Blend"></a>
+  <a href="https://tunique.shourjya.me"><img src="assets/projects/tunique.svg" width="49%" alt="Tunique v1.11.1: a private offline music player for Android, with live lyrics, search by lyrics, smart playlists, Android Auto and Blend"></a>
   <a href="https://explanix.vercel.app"><img src="assets/projects/explanix.svg" width="49%" alt="Explanix: a voice-first tutor built on the Feynman technique"></a>
 </p>
 <p align="center">
