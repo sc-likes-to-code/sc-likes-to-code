@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-label="Tunique v1.11.1: A private, offline music player for the songs you own: live lyrics, search by a line you remember, smart playlists, Android Auto and listening stats.">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-label="Tunique v1.12.0: A private, offline music player for the songs you own: live lyrics, search by a line you remember, smart playlists, Android Auto and listening stats.">
 <defs>
   <radialGradient id="g" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#ffb020" stop-opacity=".16"/><stop offset="1" stop-color="#ffb020" stop-opacity="0"/></radialGradient>
 </defs>
@@ -13,7 +13,7 @@
 <text x="36" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#a29e96">remember, smart playlists and Android Auto.</text>
 <text x="36" y="227" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5" fill="#5b5852" letter-spacing="1.1">FLUTTER · DART · KOTLIN · FIREBASE · ANDROID AUTO</text>
 <line x1="36" y1="243" x2="564" y2="243" stroke="#26252a"/>
-<text x="36" y="279" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" fill="#ece9e2" font-style="italic">v1.11.1</text>
+<text x="36" y="279" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" fill="#ece9e2" font-style="italic">v1.12.0</text>
 <text x="36" y="302" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5b5852">out now for Android 8.0+, no ads, with a new player and Home</text>
 <text x="564" y="279" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12" fill="#ffb020" text-anchor="end" letter-spacing="1.5">DOWNLOAD ↗</text>
 
